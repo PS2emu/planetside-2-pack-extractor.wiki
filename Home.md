@@ -1,4 +1,4 @@
-Welcome to the planetside-2-pack-extractor wiki!
+Welcome to the planetside-2-pack-extractor wiki! (Cloned from https://github.com/psemu/ps2ls/wiki)
 
 ## Features
 
