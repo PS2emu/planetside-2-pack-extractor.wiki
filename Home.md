@@ -9,7 +9,7 @@ Welcome to the planetside-2-pack-extractor wiki! (Cloned from https://github.com
 
 ## Development
 
-### IRC
+### ~~IRC~~
 
 ~~`#REside` on `irc.planetside-universe.com`~~
 
