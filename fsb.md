@@ -1,8 +1,8 @@
-###FSB 
+### FSB 
 
 FSBs are Fmod Sound Banks, holding the sound data for Forgelight
 
-###FSB Format
+### FSB Format
 
 Binary format in big endian order.
 
