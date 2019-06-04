@@ -37,6 +37,8 @@ Not used for this project
 * [NSA](https://github.com/PS2emu/planetside-2-pack-extractor/wiki/nsa)
 * [LST](https://github.com/PS2emu/planetside-2-pack-extractor/wiki/lst)
 * [MRN](https://github.com/PS2emu/planetside-2-pack-extractor/wiki/mrn)
+* [TOME](https://github.com/PS2emu/planetside-2-pack-extractor/wiki/tome)
+* [FXO](https://github.com/PS2emu/planetside-2-pack-extractor/wiki/fxo)
 
 ### Technologies used for Forgelight
 
